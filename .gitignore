@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Uploaded files
+uploads/
+
+# Cache
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Operating system
+.DS_Store
+Thumbs.db
